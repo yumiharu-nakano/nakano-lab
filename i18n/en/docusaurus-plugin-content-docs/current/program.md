@@ -50,7 +50,7 @@ The methodological core is to formulate constraints on distributions as **distan
 
 **Generation (forward problem)**
 
-- Structural and convergence analysis of discrete-time DDPMs — [arXiv:2406.01320](https://arxiv.org/abs/2406.01320)
+- Exponential-Integrator Error Bounds for Reverse-Time Diffusions — [arXiv:2406.01320](https://arxiv.org/abs/2406.01320)
 - Kernel-based potential mean-field games with unbiased random Fourier U-statistics — [arXiv:2605.29371](https://arxiv.org/abs/2605.29371) [[code](https://github.com/yumiharu-nakano/kernelMFG-RFU)]
 
 **Foundations (numerical analysis)**

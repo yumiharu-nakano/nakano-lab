@@ -54,7 +54,7 @@ Identify, from observed trajectories and snapshots, the generator driving a stoc
 
 **生成（順問題）側**
 
-- 離散時間DDPMの構造・収束解析 — [arXiv:2406.01320](https://arxiv.org/abs/2406.01320)
+- 逆時間拡散に対する指数積分法の誤差評価 — [arXiv:2406.01320](https://arxiv.org/abs/2406.01320)
 - カーネル型ポテンシャル平均場ゲームと不偏ランダムフーリエU統計量 — [arXiv:2605.29371](https://arxiv.org/abs/2605.29371) [[code](https://github.com/yumiharu-nakano/kernelMFG-RFU)]
 
 **土台（数値解析）**

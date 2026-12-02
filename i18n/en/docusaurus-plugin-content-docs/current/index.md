@@ -56,7 +56,7 @@ Computational mathematics for stochastic control, optimal transport, and inferen
 - Y. Nakano. Continuum-marginal optimal transport: a mesh-free kernel method. Transactions on Machine Learning Research (2026). [TMLR](https://openreview.net/forum?id=1bzgCxWYpr) [arXiv:2604.24226[math.OC]](https://arxiv.org/abs/2604.24226) [[code](https://github.com/yumiharu-nakano/alltimeOT)]
 - Y. Nakano. Inverse stochastic control via generalized Schrödinger problems. Systems & Control Letters, 218 (2026), 106614. [doi:10.1016/j.sysconle.2026.106614](https://doi.org/10.1016/j.sysconle.2026.106614)
 - Y. Nakano and T. Saito. A deep learning approach to multi-marginal optimal transport via Hilbert space embeddings of probability measures. Statist. Comput., 36 (2026), 118.  [[code](https://github.com/yumiharu-nakano/kernelMMOT)]
-- Y. Nakano. Structural and convergence analysis of discrete-time denoising diffusion probabilistic models. [arxiv:2406.01320[math.PR]](https://arxiv.org/abs/2406.01320)
+- Y. Nakano. Exponential-Integrator Error Bounds for Reverse-Time Diffusions. [arXiv:2406.01320[math.PR]](https://arxiv.org/abs/2406.01320)
 - Y. Nakano. A kernel-based method for Schrödinger bridges. Jpn. J. Ind. Appl. Math., 43 (2026), 46. [[code](https://github.com/yumiharu-nakano/kernelSB)]
 - Y. Nakano. Convergence of differentiable non-monotone schemes for fully nonlinear parabolic equations. [arXiv:1803.09446[math.NA]](https://arxiv.org/abs/1803.09446).
 - T. Saito and Y. Nakano. Solving Monge Problem by Hilbert Space Embeddings of Probability Measures, Proceedings of the 14th International Conference on Operations Research and Enterprise Systems - Volume 1: ICORES, SciTePress, pp. 294-300, 2025. (See also [arXiv:2412.03478[math.OC]](https://arxiv.org/abs/2412.03478).)
