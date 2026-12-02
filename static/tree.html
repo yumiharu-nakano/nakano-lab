@@ -211,15 +211,12 @@ const T = {
          links:[["arXiv:2610.04268","https://arxiv.org/abs/2610.04268"],["code","https://github.com/yumiharu-nakano/inverse-drift-potential"]]}
       ]},
 
-    { t:"幹C — 最適輸送・シュレディンガー橋・カーネル法", y:"2019–2026", era:"ot", trunk:true, role:"now", feeds:true,
-      d:"カーネル平均埋め込みやMMDといったRKHS埋め込みを用いて，確率測度の間の輸送問題を解く研究である．統合プログラムにおける輸送側の中心的な手法となっている．",
+    { t:"幹C — 最適輸送・シュレディンガー橋・生成サンプリング", y:"2019–2026", era:"ot", trunk:true, role:"now", feeds:true,
+      d:"カーネル平均埋め込みやMMDを用いた最適輸送・シュレディンガー橋の解法から，拡散過程による生成サンプリングとその誤差解析までを扱う．統合プログラムの輸送側と生成側をつなぐ幹である．",
       c:[
         {t:"カーネル法によるシュレディンガー橋", y:"JJIAM 2026", era:"ot",
          d:"端点制約をMMD罰則で緩和したMcKean–Vlasov型の制御問題を考え，そのε-最適制御がシュレディンガー橋の解に収束することを示した．",
          links:[["arXiv:2310.14522","https://arxiv.org/abs/2310.14522"],["code","https://github.com/yumiharu-nakano/kernelSB"]]},
-        {t:"Schrödinger–Föllmer拡散の弱近似", y:"Stat. Probab. Lett. 2024 (Endo–Nakano)", era:"ot",
-         d:"Schrödinger–Föllmer拡散のEuler–Maruyama近似について，終端分布が目標分布へ弱収束することを示した．",
-         links:[["doi:10.1016/j.spl.2024.110171","https://doi.org/10.1016/j.spl.2024.110171"]]},
         {t:"ヒルベルト空間埋め込みによる多周辺最適輸送", y:"Statist. Comput. 2026 (Saito)", era:"ot",
          d:"確率測度のヒルベルト空間埋め込みと深層学習を組み合わせ，多周辺最適輸送の解法を提案した．",
          links:[["arXiv:2412.03478","https://arxiv.org/abs/2412.03478"],["code","https://github.com/yumiharu-nakano/kernelMMOT"]]},
@@ -227,21 +224,23 @@ const T = {
          d:"確率測度のヒルベルト空間埋め込みにより，Monge問題の近似解を構成した．"},
         {t:"連続周辺最適輸送（メッシュフリー）", y:"TMLR 2026", era:"ot",
          d:"すべての時刻の周辺分布がデータとして与えられる連続周辺最適輸送を考えた．連続の方程式の弱形式をRKHSで罰則化し，速度場をメッシュフリーに再構成する．",
-         links:[["TMLR","https://openreview.net/forum?id=1bzgCxWYpr"],["arXiv:2604.24226","https://arxiv.org/abs/2604.24226"],["code","https://github.com/yumiharu-nakano/alltimeOT"]]}
+         links:[["TMLR","https://openreview.net/forum?id=1bzgCxWYpr"],["arXiv:2604.24226","https://arxiv.org/abs/2604.24226"],["code","https://github.com/yumiharu-nakano/alltimeOT"]]},
+        {t:"生成・サンプリングの誤差解析", y:"2024–2026", era:"gen", role:"now",
+         d:"シュレディンガー橋に由来する拡散過程と逆時間拡散の数値近似を，弱収束や全変動距離で評価する研究である．",
+         c:[
+           {t:"Schrödinger–Föllmer拡散の弱近似", y:"Stat. Probab. Lett. 2024 (Endo–Nakano)", era:"gen",
+            d:"Schrödinger–Föllmer拡散のEuler–Maruyama近似について，終端分布が目標分布へ弱収束することを示した．",
+            links:[["doi:10.1016/j.spl.2024.110171","https://doi.org/10.1016/j.spl.2024.110171"]]},
+           {t:"逆時間拡散に対する指数積分法の誤差評価", y:"arXiv 2024", era:"gen",
+            d:"ガウス型Ornstein–Uhlenbeck前進過程を越え，非自律線形ドリフトに有界Lipschitz摂動を加えた前進拡散と非一様時間格子を扱う．初期化誤差・学習済みスコア誤差・時間離散化誤差を分離した全変動距離評価を与え，低正則性では最大時間刻みの平方根レート，真のスコアと滑らかな密度のもとでは一次レートを示す．",
+            links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]},
+           {t:"境界で密度が消える分布のSchrödinger–Föllmerサンプリング", y:"arXiv 2026 (Kaneko–Nakano)", era:"gen",
+            d:"台の境界で目標密度が消え，ドリフトが終端時刻付近で特異になる場合のサンプリング誤差を全変動距離で評価した．相対Fisher情報を用いた評価と混合正則化により，境界での密度の消失次数に応じた収束レートを導いた．",
+            links:[["arXiv:2611.02542","https://arxiv.org/abs/2611.02542"]]}
+         ]}
       ]},
 
-    { t:"幹D — 生成モデルの収束理論", y:"2024–2026", era:"gen", trunk:true, role:"now", feeds:true,
-      d:"逆時間確率微分方程式と全変動距離評価を用いて，拡散生成モデルのサンプリング誤差を解析する研究である．統合プログラムにおける生成側の理論的な基盤となっている．",
-      c:[
-        {t:"逆時間拡散に対する指数積分法の誤差評価", y:"arXiv 2024", era:"gen",
-         d:"ガウス型Ornstein–Uhlenbeck前進過程を越え，非自律線形ドリフトに有界Lipschitz摂動を加えた前進拡散と非一様時間格子を扱う．初期化誤差・学習済みスコア誤差・時間離散化誤差を分離した全変動距離評価を与え，低正則性では最大時間刻みの平方根レート，真のスコアと滑らかな密度のもとでは一次レートを示す．",
-         links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]},
-        {t:"境界で密度が消える分布のSchrödinger–Föllmerサンプリング", y:"arXiv 2026 (Kaneko–Nakano)", era:"gen",
-         d:"台の境界で目標密度が消え，ドリフトが終端時刻付近で特異になる場合のサンプリング誤差を全変動距離で評価した．相対Fisher情報を用いた評価と混合正則化により，境界での密度の消失次数に応じた収束レートを導いた．",
-         links:[["arXiv:2611.02542","https://arxiv.org/abs/2611.02542"]]}
-      ]},
-
-    { t:"幹E — 平均場ゲーム", y:"2024–2026", era:"mfg", trunk:true, role:"now", feeds:true,
+    { t:"幹D — 平均場ゲーム", y:"2024–2026", era:"mfg", trunk:true, role:"now", feeds:true,
       d:"多数の主体の相互作用と均衡を，分布に対する制約として扱う研究である．",
       c:[
         {t:"カーネル型ポテンシャル平均場ゲームと不偏U統計量", y:"arXiv 2026", era:"mfg",
@@ -268,7 +267,7 @@ const T = {
       ]},
 
     { t:"🌳 統合プログラム — 確率微分方程式における同定と生成の理論", y:"現在〜未来", era:"future", canopy:true, role:"future",
-      d:"<b>Identification and generation in SDEs.</b> 幹B〜Eが合流する樹冠である．軌道やスナップショットの観測から確率過程の生成器を推定する<b>同定</b>（逆問題）と，確率微分方程式から望みの分布をつくる<b>生成</b>（順問題）を，確率最適輸送・シュレディンガー橋・FBSDEを共通の言語として研究する．分布に対する制約をRKHSの距離で罰則化し，不偏U統計量により標本から解くことが方法論の中心にあり，深層学習的な手法にはない<b>有限標本保証と概収束のレート</b>を備える点に特徴がある．",
+      d:"<b>Identification and generation in SDEs.</b> 幹B〜Dが合流する樹冠である．軌道やスナップショットの観測から確率過程の生成器を推定する<b>同定</b>（逆問題）と，確率微分方程式から望みの分布をつくる<b>生成</b>（順問題）を，確率最適輸送・シュレディンガー橋・FBSDEを共通の言語として研究する．分布に対する制約をRKHSの距離で罰則化し，不偏U統計量により標本から解くことが方法論の中心にあり，深層学習的な手法にはない<b>有限標本保証と概収束のレート</b>を備える点に特徴がある．",
       c:[
         {t:"課題A — 輸送：確率最適輸送の一般化", y:"進行中", era:"future", role:"now",
          d:"逆確率制御と確率最適輸送・シュレディンガー問題の関係を，古典的な場合を特殊例として含む一般的な枠組みとして確立する．"},

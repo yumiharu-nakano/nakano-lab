@@ -211,15 +211,12 @@ const T = {
          links:[["arXiv:2610.04268","https://arxiv.org/abs/2610.04268"],["code","https://github.com/yumiharu-nakano/inverse-drift-potential"]]}
       ]},
 
-    { t:"Trunk C — Optimal transport, Schrödinger bridges, and kernel methods", y:"2019–2026", era:"ot", trunk:true, role:"now", feeds:true,
-      d:"This line of work solves transport problems between probability measures using RKHS embeddings such as kernel mean embeddings and the MMD. These form the central methods on the transport side of the integrated program.",
+    { t:"Trunk C — Optimal transport, Schrödinger bridges, and generative sampling", y:"2019–2026", era:"ot", trunk:true, role:"now", feeds:true,
+      d:"This line of work develops methods for optimal transport and Schrödinger bridges using kernel mean embeddings and the MMD, and studies generative sampling by diffusion processes and its approximation error. It connects transport and generation in the integrated program.",
       c:[
         {t:"Kernel methods for Schrödinger bridges", y:"JJIAM 2026", era:"ot",
          d:"Considers McKean–Vlasov control problems whose endpoint constraint is relaxed by an MMD penalty, and shows that the resulting ε-optimal controls converge to the solution of the Schrödinger bridge.",
          links:[["arXiv:2310.14522","https://arxiv.org/abs/2310.14522"],["code","https://github.com/yumiharu-nakano/kernelSB"]]},
-        {t:"Weak approximation of Schrödinger–Föllmer diffusion", y:"Stat. Probab. Lett. 2024 (Endo–Nakano)", era:"ot",
-         d:"Shows weak convergence of the terminal distribution of an Euler–Maruyama approximation of the Schrödinger–Föllmer diffusion to the target distribution.",
-         links:[["doi:10.1016/j.spl.2024.110171","https://doi.org/10.1016/j.spl.2024.110171"]]},
         {t:"Multi-marginal optimal transport via Hilbert space embeddings", y:"Statist. Comput. 2026 (Saito)", era:"ot",
          d:"Proposes a method for multi-marginal optimal transport that combines Hilbert space embeddings of probability measures with deep learning.",
          links:[["arXiv:2412.03478","https://arxiv.org/abs/2412.03478"],["code","https://github.com/yumiharu-nakano/kernelMMOT"]]},
@@ -227,21 +224,23 @@ const T = {
          d:"Constructs approximate solutions of the Monge problem via Hilbert space embeddings of probability measures."},
         {t:"Continuum-marginal optimal transport (mesh-free)", y:"TMLR 2026", era:"ot",
          d:"Considers optimal transport in which the marginals at all times are given as data. The weak form of the continuity equation is penalized in an RKHS, and the velocity field is reconstructed without a mesh.",
-         links:[["TMLR","https://openreview.net/forum?id=1bzgCxWYpr"],["arXiv:2604.24226","https://arxiv.org/abs/2604.24226"],["code","https://github.com/yumiharu-nakano/alltimeOT"]]}
+         links:[["TMLR","https://openreview.net/forum?id=1bzgCxWYpr"],["arXiv:2604.24226","https://arxiv.org/abs/2604.24226"],["code","https://github.com/yumiharu-nakano/alltimeOT"]]},
+        {t:"Error analysis for generation and sampling", y:"2024–2026", era:"gen", role:"now",
+         d:"Studies numerical approximations of Schrödinger-bridge-related diffusions and reverse-time diffusions through weak convergence and total-variation bounds.",
+         c:[
+           {t:"Weak approximation of Schrödinger–Föllmer diffusion", y:"Stat. Probab. Lett. 2024 (Endo–Nakano)", era:"gen",
+            d:"Shows weak convergence of the terminal distribution of an Euler–Maruyama approximation of the Schrödinger–Föllmer diffusion to the target distribution.",
+            links:[["doi:10.1016/j.spl.2024.110171","https://doi.org/10.1016/j.spl.2024.110171"]]},
+           {t:"Exponential-Integrator Error Bounds for Reverse-Time Diffusions", y:"arXiv 2024", era:"gen",
+            d:"Develops total-variation error bounds for exponential-integrator sampling beyond Gaussian Ornstein–Uhlenbeck forward processes, allowing a nonautonomous linear drift with a bounded Lipschitz perturbation, time-dependent diffusion, and nonuniform grids. The bound separates initialization, learned-score, and time-discretization errors, with a square-root rate under low regularity and a first-order rate for exact scores under smooth-density regularity.",
+            links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]},
+           {t:"Total variation bounds for Schrödinger–Föllmer sampling of boundary-vanishing densities", y:"arXiv 2026 (Kaneko–Nakano)", era:"gen",
+            d:"Bounds the total-variation sampling error when the target density vanishes at the support boundary and the drift becomes singular near terminal time. A relative-Fisher-information estimate and mixture regularization yield rates that depend on the density's order of vanishing at the boundary.",
+            links:[["arXiv:2611.02542","https://arxiv.org/abs/2611.02542"]]}
+         ]}
       ]},
 
-    { t:"Trunk D — Convergence theory of generative models", y:"2024–2026", era:"gen", trunk:true, role:"now", feeds:true,
-      d:"This line of work analyzes sampling errors in diffusion generative models using reverse-time stochastic differential equations and total-variation bounds. It is the theoretical foundation on the generation side of the integrated program.",
-      c:[
-        {t:"Exponential-Integrator Error Bounds for Reverse-Time Diffusions", y:"arXiv 2024", era:"gen",
-         d:"Develops total-variation error bounds for exponential-integrator sampling beyond Gaussian Ornstein–Uhlenbeck forward processes, allowing a nonautonomous linear drift with a bounded Lipschitz perturbation, time-dependent diffusion, and nonuniform grids. The bound separates initialization, learned-score, and time-discretization errors, with a square-root rate under low regularity and a first-order rate for exact scores under smooth-density regularity.",
-         links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]},
-        {t:"Total variation bounds for Schrödinger–Föllmer sampling of boundary-vanishing densities", y:"arXiv 2026 (Kaneko–Nakano)", era:"gen",
-         d:"Bounds the total-variation sampling error when the target density vanishes at the support boundary and the drift becomes singular near terminal time. A relative-Fisher-information estimate and mixture regularization yield rates that depend on the density's order of vanishing at the boundary.",
-         links:[["arXiv:2611.02542","https://arxiv.org/abs/2611.02542"]]}
-      ]},
-
-    { t:"Trunk E — Mean-field games", y:"2024–2026", era:"mfg", trunk:true, role:"now", feeds:true,
+    { t:"Trunk D — Mean-field games", y:"2024–2026", era:"mfg", trunk:true, role:"now", feeds:true,
       d:"This line of work treats interactions and equilibria among many agents as constraints on distributions.",
       c:[
         {t:"Kernel-based potential mean-field games with unbiased U-statistics", y:"arXiv 2026", era:"mfg",
@@ -268,7 +267,7 @@ const T = {
       ]},
 
     { t:"🌳 Integrated program — A theory of identification and generation in SDEs", y:"Present → future", era:"future", canopy:true, role:"future",
-      d:"The canopy where Trunks B–E converge. The program studies <b>identification</b> (the inverse problem: estimating the generator of a stochastic process from observed trajectories and snapshots) and <b>generation</b> (the forward problem: producing target distributions from a stochastic differential equation), using stochastic optimal transport, Schrödinger bridges, and FBSDEs as a common language. Its methodological core is to penalize distributional constraints by RKHS distances and to solve them from samples via unbiased U-statistics. A distinguishing feature is the <b>finite-sample guarantees and almost-sure convergence rates</b> that deep-learning approaches lack.",
+      d:"The canopy where Trunks B–D converge. The program studies <b>identification</b> (the inverse problem: estimating the generator of a stochastic process from observed trajectories and snapshots) and <b>generation</b> (the forward problem: producing target distributions from a stochastic differential equation), using stochastic optimal transport, Schrödinger bridges, and FBSDEs as a common language. Its methodological core is to penalize distributional constraints by RKHS distances and to solve them from samples via unbiased U-statistics. A distinguishing feature is the <b>finite-sample guarantees and almost-sure convergence rates</b> that deep-learning approaches lack.",
       c:[
         {t:"Topic A — Transport: generalizing stochastic optimal transport", y:"Ongoing", era:"future", role:"now",
          d:"Establishes the relationship between inverse stochastic control and stochastic optimal transport and the Schrödinger problem as a general framework that contains the classical cases as special instances."},
