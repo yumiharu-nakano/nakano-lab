@@ -217,8 +217,9 @@ const T = {
         {t:"カーネル法によるシュレディンガー橋", y:"JJIAM 2026", era:"ot",
          d:"端点制約をMMD罰則で緩和したMcKean–Vlasov型の制御問題を考え，そのε-最適制御がシュレディンガー橋の解に収束することを示した．",
          links:[["arXiv:2310.14522","https://arxiv.org/abs/2310.14522"],["code","https://github.com/yumiharu-nakano/kernelSB"]]},
-        {t:"Schrödinger–Föllmer拡散の弱近似", y:"Stat.Probab.Lett. 2024 (Endo)", era:"ot",
-         d:"サンプリングに用いられるSchrödinger–Föllmer拡散の弱近似を解析した．"},
+        {t:"Schrödinger–Föllmer拡散の弱近似", y:"Stat. Probab. Lett. 2024 (Endo–Nakano)", era:"ot",
+         d:"Schrödinger–Föllmer拡散のEuler–Maruyama近似について，終端分布が目標分布へ弱収束することを示した．",
+         links:[["doi:10.1016/j.spl.2024.110171","https://doi.org/10.1016/j.spl.2024.110171"]]},
         {t:"ヒルベルト空間埋め込みによる多周辺最適輸送", y:"Statist. Comput. 2026 (Saito)", era:"ot",
          d:"確率測度のヒルベルト空間埋め込みと深層学習を組み合わせ，多周辺最適輸送の解法を提案した．",
          links:[["arXiv:2412.03478","https://arxiv.org/abs/2412.03478"],["code","https://github.com/yumiharu-nakano/kernelMMOT"]]},
@@ -234,7 +235,10 @@ const T = {
       c:[
         {t:"逆時間拡散に対する指数積分法の誤差評価", y:"arXiv 2024", era:"gen",
          d:"ガウス型Ornstein–Uhlenbeck前進過程を越え，非自律線形ドリフトに有界Lipschitz摂動を加えた前進拡散と非一様時間格子を扱う．初期化誤差・学習済みスコア誤差・時間離散化誤差を分離した全変動距離評価を与え，低正則性では最大時間刻みの平方根レート，真のスコアと滑らかな密度のもとでは一次レートを示す．",
-         links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]}
+         links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]},
+        {t:"境界で密度が消える分布のSchrödinger–Föllmerサンプリング", y:"arXiv 2026 (Kaneko–Nakano)", era:"gen",
+         d:"台の境界で目標密度が消え，ドリフトが終端時刻付近で特異になる場合のサンプリング誤差を全変動距離で評価した．相対Fisher情報を用いた評価と混合正則化により，境界での密度の消失次数に応じた収束レートを導いた．",
+         links:[["arXiv:2611.02542","https://arxiv.org/abs/2611.02542"]]}
       ]},
 
     { t:"幹E — 平均場ゲーム", y:"2024–2026", era:"mfg", trunk:true, role:"now", feeds:true,
@@ -242,7 +246,10 @@ const T = {
       c:[
         {t:"カーネル型ポテンシャル平均場ゲームと不偏U統計量", y:"arXiv 2026", era:"mfg",
          d:"ポテンシャル型平均場ゲームを，MMD罰則と符号付きランダムフーリエ特徴によるU統計量を用いて標本レベルで解く手法を提案した．概収束のレートを示し，100次元のシュレディンガー橋の数値実験と電気自動車の充電問題への応用を行った．シュレディンガー橋は特殊な場合として含まれる．",
-         links:[["arXiv:2605.29371","https://arxiv.org/abs/2605.29371"],["code","https://github.com/yumiharu-nakano/kernelMFG-RFU"]]}
+         links:[["arXiv:2605.29371","https://arxiv.org/abs/2605.29371"],["code","https://github.com/yumiharu-nakano/kernelMFG-RFU"]]},
+        {t:"オーバーセリングとキャンセルを伴う動的チケット価格の平均場ゲーム", y:"arXiv 2026 (Chen–Nakano)", era:"mfg",
+         d:"在庫を越える販売と確率的なキャンセルを取り入れた有限状態のチケット価格モデルを解析した．価格集合のコンパクト性と同点時の選択規則などの仮定のもとでMarkov型平均場均衡の存在を示し，終端時の在庫不足ペナルティの影響を数値実験で調べた．",
+         links:[["arXiv:2611.02402","https://arxiv.org/abs/2611.02402"]]}
       ]},
 
     { t:"起源 — 数理ファイナンス・リスク・保険", y:"2003–2015", era:"past", trunk:true, role:"past",

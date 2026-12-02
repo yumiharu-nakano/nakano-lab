@@ -217,8 +217,9 @@ const T = {
         {t:"Kernel methods for Schrödinger bridges", y:"JJIAM 2026", era:"ot",
          d:"Considers McKean–Vlasov control problems whose endpoint constraint is relaxed by an MMD penalty, and shows that the resulting ε-optimal controls converge to the solution of the Schrödinger bridge.",
          links:[["arXiv:2310.14522","https://arxiv.org/abs/2310.14522"],["code","https://github.com/yumiharu-nakano/kernelSB"]]},
-        {t:"Weak approximation of Schrödinger–Föllmer diffusion", y:"Stat.Probab.Lett. 2024 (Endo)", era:"ot",
-         d:"Analyzes the weak approximation of the Schrödinger–Föllmer diffusion used for sampling."},
+        {t:"Weak approximation of Schrödinger–Föllmer diffusion", y:"Stat. Probab. Lett. 2024 (Endo–Nakano)", era:"ot",
+         d:"Shows weak convergence of the terminal distribution of an Euler–Maruyama approximation of the Schrödinger–Föllmer diffusion to the target distribution.",
+         links:[["doi:10.1016/j.spl.2024.110171","https://doi.org/10.1016/j.spl.2024.110171"]]},
         {t:"Multi-marginal optimal transport via Hilbert space embeddings", y:"Statist. Comput. 2026 (Saito)", era:"ot",
          d:"Proposes a method for multi-marginal optimal transport that combines Hilbert space embeddings of probability measures with deep learning.",
          links:[["arXiv:2412.03478","https://arxiv.org/abs/2412.03478"],["code","https://github.com/yumiharu-nakano/kernelMMOT"]]},
@@ -234,7 +235,10 @@ const T = {
       c:[
         {t:"Exponential-Integrator Error Bounds for Reverse-Time Diffusions", y:"arXiv 2024", era:"gen",
          d:"Develops total-variation error bounds for exponential-integrator sampling beyond Gaussian Ornstein–Uhlenbeck forward processes, allowing a nonautonomous linear drift with a bounded Lipschitz perturbation, time-dependent diffusion, and nonuniform grids. The bound separates initialization, learned-score, and time-discretization errors, with a square-root rate under low regularity and a first-order rate for exact scores under smooth-density regularity.",
-         links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]}
+         links:[["arXiv:2406.01320","https://arxiv.org/abs/2406.01320"]]},
+        {t:"Total variation bounds for Schrödinger–Föllmer sampling of boundary-vanishing densities", y:"arXiv 2026 (Kaneko–Nakano)", era:"gen",
+         d:"Bounds the total-variation sampling error when the target density vanishes at the support boundary and the drift becomes singular near terminal time. A relative-Fisher-information estimate and mixture regularization yield rates that depend on the density's order of vanishing at the boundary.",
+         links:[["arXiv:2611.02542","https://arxiv.org/abs/2611.02542"]]}
       ]},
 
     { t:"Trunk E — Mean-field games", y:"2024–2026", era:"mfg", trunk:true, role:"now", feeds:true,
@@ -242,7 +246,10 @@ const T = {
       c:[
         {t:"Kernel-based potential mean-field games with unbiased U-statistics", y:"arXiv 2026", era:"mfg",
          d:"Proposes a method that solves potential mean-field games at the sample level using an MMD penalty and U-statistics built from signed random Fourier features. Almost-sure convergence rates are established, with 100-dimensional Schrödinger bridge experiments and an application to electric-vehicle charging. Schrödinger bridges are included as a special case.",
-         links:[["arXiv:2605.29371","https://arxiv.org/abs/2605.29371"],["code","https://github.com/yumiharu-nakano/kernelMFG-RFU"]]}
+         links:[["arXiv:2605.29371","https://arxiv.org/abs/2605.29371"],["code","https://github.com/yumiharu-nakano/kernelMFG-RFU"]]},
+        {t:"Mean Field Games in Dynamic Ticket Pricing with Overselling and Cancellations", y:"arXiv 2026 (Chen–Nakano)", era:"mfg",
+         d:"Studies a finite-state ticket-pricing model with overselling and stochastic cancellations. Under assumptions including a compact price set and a tie-breaking rule, it proves existence of a selected Markovian mean field equilibrium and uses numerical experiments to examine terminal penalties for unresolved negative inventory.",
+         links:[["arXiv:2611.02402","https://arxiv.org/abs/2611.02402"]]}
       ]},
 
     { t:"Origins — Mathematical finance, risk, and insurance", y:"2003–2015", era:"past", trunk:true, role:"past",
