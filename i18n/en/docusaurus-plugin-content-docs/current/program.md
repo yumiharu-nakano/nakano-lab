@@ -41,6 +41,7 @@ The methodological core is to formulate constraints on distributions as **distan
 - Well-posedness and numerical methods for inverse stochastic optimal control — [Automatica 149 (2023), 110831](https://doi.org/10.1016/j.automatica.2022.110831)
 - Inverse stochastic control via generalized Schrödinger problems — [Systems & Control Letters 219 (2027), 106614](https://doi.org/10.1016/j.sysconle.2026.106614)
 - Drift-potential identification free of time-step bias — [arXiv:2610.04268](https://arxiv.org/abs/2610.04268) [[code](https://github.com/yumiharu-nakano/inverse-drift-potential)]
+- Duality and Well-Posedness for Path-Dependent Inverse Stochastic Control — [arXiv:2612.16176](https://arxiv.org/abs/2612.16176)
 
 **Transport**
 

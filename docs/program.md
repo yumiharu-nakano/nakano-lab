@@ -45,6 +45,7 @@ Identify, from observed trajectories and snapshots, the generator driving a stoc
 - 逆確率最適制御の適切性と数値解法 — [Automatica 149 (2023), 110831](https://doi.org/10.1016/j.automatica.2022.110831)
 - 一般化シュレディンガー問題による逆確率制御 — [Systems & Control Letters 219 (2027), 106614](https://doi.org/10.1016/j.sysconle.2026.106614)
 - Δt-バイアスフリーなドリフトポテンシャル同定 — [arXiv:2610.04268](https://arxiv.org/abs/2610.04268) [[code](https://github.com/yumiharu-nakano/inverse-drift-potential)]
+- 経路依存型の逆確率制御の双対性と適切性 — [arXiv:2612.16176](https://arxiv.org/abs/2612.16176)
 
 **輸送側**
 
