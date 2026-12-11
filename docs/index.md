@@ -53,6 +53,7 @@ Computational mathematics for stochastic control, optimal transport, and inferen
 <details>
   <summary>論文</summary>
 
+- Y. Nakano. Duality and Well-Posedness for Path-Dependent Inverse Stochastic Control. [arXiv:2612.16176[math.OC]](https://arxiv.org/abs/2612.16176)
 - T. Kaneko and Y. Nakano. Total variation bounds for Schrödinger–Föllmer sampling of boundary-vanishing densities. [arXiv:2611.02542[math.PR]](https://arxiv.org/abs/2611.02542)
 - Y. Chen and Y. Nakano. Mean Field Games in Dynamic Ticket Pricing with Overselling and Cancellations. [arXiv:2611.02402[math.OC]](https://arxiv.org/abs/2611.02402)
 - Y. Nakano. Convergence of kernel and neural-network methods for Hamilton-Jacobi-Bellman equations on unbounded domains. [arXiv:2610.09299[math.NA]](https://arxiv.org/abs/2610.09299) [[code](https://github.com/yumiharu-nakano/hjb-residual-methods)]
